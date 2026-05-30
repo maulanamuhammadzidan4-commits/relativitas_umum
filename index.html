@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="card-container">
+        <div class="card">
+            <h2>E=mc<sup>2</sup></h2>
+            <div class="content">
+                <div class="masukkan">
+                    <label for="m">Massa</label>
+                    <input id="m" type="text" placeholder="Massa (kg)">
+                </div>
+                <button onclick="hitung()">Hitung</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="hasil-container">
+        <div class="card-hasil">
+            <h2>Hasil</h2>
+            <div class="hasil">
+                <table>
+                    <tr>
+                        <th>Tipe</th>
+                        <th>Nilai</th>
+                    </tr>
+                    <tr>
+                        <td>Massa (m) kg</td>
+                        <td><span id="massa"></span></td>
+                    </tr>
+                    <tr>
+                        <td>Cahaya (C<sup>2</sup>)</td>
+                        <td><span id="c"></span></td>
+                    </tr>
+                </table>
+                <p>Hasilnya: <span id="e"></span> Joule.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
