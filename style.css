@@ -119,3 +119,62 @@ h2:hover {
     transition: all 0.3s ease;
 }
 
+.hasil {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.hasil table{
+    margin: auto;
+    border-collapse: collapse;
+    width: 60%;
+    background-color: #fdfaff;
+    box-shadow: 0 0 10px rgba(71, 0, 138, 0.112);
+    align-self: center;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid blueviolet;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(132, 0, 255);
+    color: #fdfaff;
+}
+
+#massa {
+    color: brown;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#massa:hover {
+    text-shadow: 0 5px 10px rgba(165, 42, 42, 0.3);
+}
+
+#c {
+    color: gold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#c:hover {
+    color: rgb(255, 233, 107);
+    text-decoration: underline;
+    text-shadow: 0 0 10 gold;
+}
+
+#e {
+    color: #11001a;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#e:hover {
+    color: darkred;
+    text-decoration: underline;
+    letter-spacing: 1px;
+}
